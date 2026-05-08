@@ -1,0 +1,74 @@
+body{
+  font-family: IM Fell Double Pica, serif;
+  background-color: rgb(226, 186, 241);
+  font-size: 16px;
+}
+
+footer{
+  font-size: 11px;
+}
+
+header{
+  background-color: rgb(240, 240, 240);
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  position: sticky;
+}
+
+.logo {
+  width: 40%;
+  min-width: 300px;
+}
+
+.logo figure {
+  margin: 0;
+  padding: 0;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.menu{
+  position: sticky;
+  background-color: #ffffff60;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10%;
+  padding: 15px;
+}
+
+a{
+  color: rgb(132, 0, 255);
+}
+
+h2{
+  text-align: center;
+  color: rgb(132, 0, 255);
+  text-decoration: underline;
+}
+
+h3{
+  color: black
+}
+
+h4{
+  color: rgb(132, 0, 255);
+}
+
+figure{text-align: center;}
+
+.pics img{
+  height: 200px;
+  width: 100%;   
+  max-width: 300px;   
+  object-fit: cover;
+}
+
+.pics{
+  display: flex;
+  flex-wrap: wrap;
+}
